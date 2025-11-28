@@ -439,7 +439,7 @@ void dance_6_reset(tap_dance_state_t *state, void *user_data) {
 tap_dance_action_t tap_dance_actions[] = {
         [DANCE_0] = ACTION_TAP_DANCE_TAP_HOLD(KC_O, KC_MINUS),
         [DANCE_1] = ACTION_TAP_DANCE_TAP_HOLD(KC_P, KC_EQUAL),
-        [DANCE_3] = ACTION_TAP_DANCE_TAP_HOLD(KC_UP, KC_SLASH),
+        [DANCE_3] = ACTION_TAP_DANCE_TAP_HOLD(KC_SLASH, KC_UP),
         [DANCE_2] = ACTION_TAP_DANCE_FN_ADVANCED(on_dance_2, dance_2_finished, dance_2_reset),
         [DANCE_4] = ACTION_TAP_DANCE_FN_ADVANCED(on_dance_4, dance_4_finished, dance_4_reset),
         [DANCE_5] = ACTION_TAP_DANCE_FN_ADVANCED(NULL, dance_5_finished, dance_5_reset),
